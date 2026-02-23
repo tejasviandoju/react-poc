@@ -1,0 +1,42 @@
+.container {
+	max-width: 600px;
+	margin: 40px auto;
+	padding: 20px;
+	font-family: Arial, sans-serif;
+}
+
+h2 {
+	text-align: center;
+}
+
+.search-input {
+	width: 100%;
+	padding: 8px;
+	margin-bottom: 20px;
+}
+
+form {
+	margin-bottom: 20px;
+}
+
+input {
+	width: 100%;
+	padding: 8px;
+	margin-bottom: 10px;
+}
+
+button {
+	padding: 6px 12px;
+	margin-right: 8px;
+	cursor: pointer;
+}
+
+.employee-item {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	border: 1px solid #ddd;
+	padding: 10px;
+	margin-bottom: 10px;
+	border-radius: 4px;
+}
